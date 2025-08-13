@@ -1,0 +1,1067 @@
+/* Colores inspirados en la bandera de Antioquia y la naturaleza de La Pintada */
+:root {
+    --color-blanco: #ffffff;
+    --color-verde: #2d5a3d;
+    --color-verde-claro: #4a7c3a;
+    --color-dorado: #ffd700;
+    --color-cafe: #8b4513;
+    --color-azul-rio: #4682b4;
+    --color-tierra: #d2691e;
+    --color-rojo-ladrillo: #b22222;
+    --color-gris-montana: #708090;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, var(--color-verde-claro) 0%, var(--color-verde) 100%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(45deg, var(--color-verde), var(--color-verde-claro));
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 2rem 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: bounce 2s ease-in-out infinite alternate;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-10px); }
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+/* Hero Section */
+.hero {
+    background: var(--color-blanco);
+    padding: 4rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><defs><radialGradient id="a" cx="50%" cy="0%" r="100%"><stop offset="0%" stop-color="%23ffd700" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ffd700" stop-opacity="0"/></radialGradient></defs><ellipse cx="50" cy="0" rx="50" ry="20" fill="url(%23a)"/></svg>') repeat-x;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h2 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2.5rem;
+    color: var(--color-verde);
+    margin-bottom: 1rem;
+}
+
+.frase-emblematica {
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--color-cafe);
+    background: var(--color-dorado);
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transform: rotate(-2deg);
+}
+
+/* About Section */
+.about {
+    background: var(--color-blanco);
+    padding: 4rem 0;
+}
+
+.about h2 {
+    text-align: center;
+    color: var(--color-verde);
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.text-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.text-content p {
+    margin-bottom: 1.5rem;
+}
+
+blockquote {
+    background: var(--color-dorado);
+    padding: 1.5rem;
+    border-radius: 15px;
+    font-style: italic;
+    border-left: 5px solid var(--color-verde);
+    margin-top: 2rem;
+    position: relative;
+}
+
+blockquote::before {
+    content: '"';
+    font-size: 4rem;
+    color: var(--color-verde);
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    line-height: 1;
+}
+
+/* Ilustración del paisaje */
+.paisaje-pintado {
+    width: 300px;
+    height: 200px;
+    margin: 0 auto;
+    position: relative;
+    background: linear-gradient(to bottom, #87ceeb 0%, #98fb98 70%, #8fbc8f 100%);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.montanas {
+    position: absolute;
+    bottom: 60px;
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(45deg, var(--color-gris-montana), var(--color-verde));
+    clip-path: polygon(0 100%, 25% 20%, 50% 60%, 75% 10%, 100% 40%, 100% 100%);
+}
+
+.rio {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 30px;
+    background: var(--color-azul-rio);
+    border-radius: 50% 50% 0 0;
+}
+
+.casita {
+    position: absolute;
+    bottom: 35px;
+    right: 30px;
+    width: 25px;
+    height: 20px;
+    background: var(--color-rojo-ladrillo);
+}
+
+.casita::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -5px;
+    width: 35px;
+    height: 20px;
+    background: var(--color-cafe);
+    clip-path: polygon(0 100%, 50% 0, 100% 100%);
+}
+
+.cafe {
+    position: absolute;
+    bottom: 45px;
+    left: 40px;
+    width: 8px;
+    height: 15px;
+    background: var(--color-cafe);
+    border-radius: 50% 50% 0 0;
+}
+
+.cafe::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: -2px;
+    width: 12px;
+    height: 12px;
+    background: #228b22;
+    border-radius: 50%;
+}
+
+/* Tradiciones Section */
+.tradiciones {
+    background: linear-gradient(135deg, var(--color-dorado) 0%, #ffa500 100%);
+    padding: 4rem 0;
+}
+
+.tradiciones h2 {
+    text-align: center;
+    color: var(--color-verde);
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.tradiciones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.tradicion {
+    background: var(--color-blanco);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tradicion:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.tradicion .icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.tradicion h3 {
+    color: var(--color-verde);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.tradicion p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.tradicion em {
+    color: var(--color-cafe);
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Frases Section */
+.frases {
+    background: var(--color-blanco);
+    padding: 4rem 0;
+}
+
+.frases h2 {
+    text-align: center;
+    color: var(--color-verde);
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.frases-carousel {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    height: 200px;
+}
+
+.frase-card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(45deg, var(--color-verde), var(--color-verde-claro));
+    color: var(--color-blanco);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.5s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.frase-card.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.frase-card h3 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--color-dorado);
+}
+
+.carousel-controls {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.carousel-controls button {
+    background: var(--color-verde);
+    color: var(--color-blanco);
+    border: none;
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background 0.3s ease;
+}
+
+.carousel-controls button:hover {
+    background: var(--color-verde-claro);
+}
+
+/* Celebración Section */
+.celebracion {
+    background: linear-gradient(135deg, var(--color-tierra) 0%, #cd853f 100%);
+    padding: 4rem 0;
+    color: var(--color-blanco);
+}
+
+.celebracion h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.celebration-timeline {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    background: rgba(255,255,255,0.1);
+    padding: 1.5rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.time {
+    background: var(--color-dorado);
+    color: var(--color-verde);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-weight: bold;
+    min-width: 100px;
+    text-align: center;
+    margin-right: 2rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.activity h4 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-dorado);
+}
+
+/* Gallery Section con imágenes reales - VISIBILIDAD ARREGLADA */
+.gallery {
+    background: var(--color-blanco);
+    padding: 4rem 0;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.gallery h2 {
+    text-align: center;
+    color: var(--color-verde);
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.image-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.image-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    height: 250px;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+    background: var(--color-gris-montana);
+}
+
+.image-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.image-card:hover img {
+    transform: scale(1.1);
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: var(--color-blanco);
+    padding: 2rem 1.5rem 1.5rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.image-card:hover .image-overlay {
+    transform: translateY(0);
+}
+
+.image-overlay h3 {
+    font-family: 'Fredoka One', cursive;
+    margin-bottom: 0.5rem;
+    color: var(--color-dorado);
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Galería de la Antioqueñidad - VISIBILIDAD ARREGLADA */
+.antioqueñidad-gallery {
+    background: linear-gradient(135deg, var(--color-dorado) 0%, #ffa500 100%);
+    padding: 4rem 0;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.antioqueñidad-gallery h2 {
+    text-align: center;
+    color: var(--color-verde);
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.antioqueñidad-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Para 3 imágenes, asegurar que se vean centradas */
+@media (min-width: 900px) {
+    .antioqueñidad-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 899px) {
+    .antioqueñidad-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+.celebration-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    height: 220px;
+    background: var(--color-blanco);
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+}
+
+.celebration-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.celebration-card img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.celebration-card:hover img {
+    filter: brightness(1.1) saturate(1.2);
+}
+
+.celebration-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--color-blanco);
+    padding: 1rem;
+    height: 30%;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.celebration-overlay h3 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--color-verde);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.celebration-overlay p {
+    color: var(--color-cafe);
+    font-size: 0.9rem;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Modal para imágenes */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+    position: relative;
+    margin: 5% auto;
+    padding: 2rem;
+    width: 90%;
+    max-width: 800px;
+    background: var(--color-blanco);
+    border-radius: 20px;
+    animation: slideIn 0.3s ease;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.close-button {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-verde);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-button:hover {
+    color: var(--color-rojo-ladrillo);
+}
+
+#modalImage {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.modal-caption {
+    text-align: center;
+    color: var(--color-verde);
+}
+
+.modal-caption h3 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Sección de juegos interactivos - ARREGLADO */
+.interactive-games {
+    background: linear-gradient(135deg, var(--color-verde-claro) 0%, var(--color-azul-rio) 100%);
+    padding: 4rem 0;
+    color: var(--color-blanco);
+    display: block !important;
+    visibility: visible !important;
+}
+
+.interactive-games h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-family: 'Fredoka One', cursive;
+    color: var(--color-blanco);
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, background 0.3s ease;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.25);
+    border-color: var(--color-dorado);
+}
+
+.game-card h3 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--color-dorado);
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.game-card p {
+    color: var(--color-blanco);
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.game-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin: 1.5rem 0;
+}
+
+.game-options button {
+    background: var(--color-dorado);
+    color: var(--color-verde);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.game-options button:hover {
+    background: var(--color-blanco);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.game-options button:active {
+    transform: scale(0.95);
+}
+
+.game-options button.correct {
+    background: #4CAF50 !important;
+    color: white !important;
+    animation: correctAnswer 0.5s ease;
+}
+
+.game-options button.incorrect {
+    background: #f44336 !important;
+    color: white !important;
+    animation: incorrectAnswer 0.5s ease;
+}
+
+@keyframes correctAnswer {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+@keyframes incorrectAnswer {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+    100% { transform: translateX(0); }
+}
+
+.play-button {
+    background: var(--color-dorado);
+    color: var(--color-verde);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    margin: 1rem 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.play-button:hover {
+    background: var(--color-blanco);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.play-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Resultados de los juegos */
+#phrase-result, #coffee-result, #music-result {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border-radius: 15px;
+    font-weight: bold;
+    min-height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+}
+
+/* Controles de música */
+#music-controls {
+    margin-top: 1rem;
+    animation: fadeIn 0.5s ease;
+}
+
+#music-controls p {
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: var(--color-dorado);
+}
+
+/* Efectos de sonido visuales mejorados */
+.sound-wave {
+    display: inline-block;
+    animation: soundWave 1s ease-in-out infinite;
+    margin: 0 2px;
+    color: var(--color-dorado);
+}
+
+@keyframes soundWave {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(1.5); }
+}
+
+.sound-wave:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.sound-wave:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+/* Mejoras al carrusel de frases */
+.voting-section {
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.vote-btn {
+    background: var(--color-dorado);
+    color: var(--color-verde);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.vote-btn:hover {
+    background: var(--color-blanco);
+    transform: scale(1.1);
+}
+
+.vote-btn:active {
+    animation: heartbeat 0.3s ease;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1.1); }
+    50% { transform: scale(1.3); }
+}
+
+.vote-count {
+    color: var(--color-dorado);
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+#carousel-counter {
+    color: var(--color-dorado);
+    font-weight: bold;
+    margin: 0 1rem;
+    font-family: 'Fredoka One', cursive;
+}
+
+.auto-play-control {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+#autoPlayBtn {
+    background: var(--color-dorado);
+    color: var(--color-verde);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#autoPlayBtn:hover {
+    background: var(--color-blanco);
+}
+
+/* Efectos de sonido visuales */
+.sound-wave {
+    display: inline-block;
+    animation: soundWave 1s ease-in-out infinite;
+}
+
+@keyframes soundWave {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(1.5); }
+}
+
+/* Animaciones de entrada ARREGLADAS */
+.fade-in {
+    animation: fadeInUp 0.6s ease forwards;
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Asegurar que los elementos sean visibles por defecto */
+.image-card, .celebration-card, .game-card {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+}
+
+/* Animaciones mejoradas al hacer scroll */
+.timeline-item, .tradicion {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+/* Notificaciones de juego */
+.game-notification {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--color-dorado);
+    color: var(--color-verde);
+    padding: 2rem;
+    border-radius: 20px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.5rem;
+    z-index: 9999;
+    animation: popIn 0.5s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+@keyframes popIn {
+    0% { transform: translate(-50%, -50%) scale(0); }
+    80% { transform: translate(-50%, -50%) scale(1.1); }
+    100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* Footer */
+footer {
+    background: var(--color-verde);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 2rem 0;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer em {
+    color: var(--color-dorado);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .frase-emblematica {
+        font-size: 1rem;
+        padding: 0.8rem 1.5rem;
+    }
+    
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .paisaje-pintado {
+        width: 250px;
+        height: 160px;
+    }
+    
+    .tradiciones-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .time {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+    
+    .frase-emblematica {
+        font-size: 0.9rem;
+        padding: 0.6rem 1rem;
+    }
+}

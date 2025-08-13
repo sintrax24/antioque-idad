@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día de la Antioqueñidad - La Pintada</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎉 Día de la Antioqueñidad 🎉</h1>
+            <p class="subtitle">Celebrando nuestras raíces en La Pintada, Antioquia</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>¡Qué viva Antioquia, parcero!</h2>
+                    <p class="frase-emblematica">"Antioquia es donde el río Cauca se vuelve paisaje y el corazón se vuelve montaña"</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2>🏞️ La Pintada: Joya del Suroeste Antioqueño</h2>
+                <div class="content-grid">
+                    <div class="text-content">
+                        <p>Cada 11 de agosto celebramos el <strong>Día de la Antioqueñidad</strong>, una fecha para honrar nuestras tradiciones, nuestra cultura paisa y el orgullo de ser antioqueños.</p>
+                        
+                        <p>En La Pintada, este día se vive con especial emoción, pues somos herederos de la cultura arriера, del café de montaña y de la hospitalidad que nos caracteriza como paisas.</p>
+
+                        <blockquote>
+                            "En La Pintada no hay extraños, solo amigos que no hemos saludado todavía"
+                        </blockquote>
+                    </div>
+                    <div class="illustration">
+                        <div class="paisaje-pintado">
+                            <div class="montanas"></div>
+                            <div class="rio"></div>
+                            <div class="casita"></div>
+                            <div class="cafe"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tradiciones">
+            <div class="container">
+                <h2>🎭 Nuestras Tradiciones</h2>
+                <div class="tradiciones-grid">
+                    <div class="tradicion">
+                        <div class="icon">☕</div>
+                        <h3>El Café de la Abuela</h3>
+                        <p>En La Pintada, el café no es solo una bebida, es un abrazo en taza que une familias y genera conversaciones que duran hasta altas horas.</p>
+                        <em>"Un cafecito bien cargadito pa' empezar el día con energía"</em>
+                    </div>
+                    
+                    <div class="tradicion">
+                        <div class="icon">🎵</div>
+                        <h3>La Música Carrilera</h3>
+                        <p>Los acordeones y las guacharacas resuenan en nuestras fiestas, recordándonos las raíces de nuestra cultura musical antioqueña.</p>
+                        <em>"Que suene la carranga que aquí se baila hasta el amanecer"</em>
+                    </div>
+                    
+                    <div class="tradicion">
+                        <div class="icon">🍲</div>
+                        <h3>La Bandeja Paisa</h3>
+                        <p>Frijoles, chicharrón, huevo, arepa... cada ingrediente cuenta la historia de nuestra tierra fértil y generosa.</p>
+                        <em>"Una bandeja paisa bien servida es como un abrazo de la tierra"</em>
+                    </div>
+                    
+                    <div class="tradicion">
+                        <div class="icon">🏇</div>
+                        <h3>Las Cabalgatas</h3>
+                        <p>Los jinetes de La Pintada mantienen viva la tradición arrieta, desfilando con orgullo por nuestros caminos de montaña.</p>
+                        <em>"A lomo de mula se forjó esta tierra de trabajadores"</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="frases">
+            <div class="container">
+                <h2>💬 Frases que nos Identifican</h2>
+                <div class="frases-carousel">
+                    <div class="frase-card active" data-votes="0">
+                        <h3>"¡Ey, ave María pues!"</h3>
+                        <p>Expresión de sorpresa típicamente paisa que usamos en cualquier situación inesperada.</p>
+                        <div class="voting-section">
+                            <button onclick="voteFrase(0)" class="vote-btn">❤️ Me gusta</button>
+                            <span class="vote-count">0 votos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="frase-card" data-votes="0">
+                        <h3>"¿Quiubo, bien o no?"</h3>
+                        <p>El saludo más paisa que existe, una forma cariñosa de preguntar cómo estás.</p>
+                        <div class="voting-section">
+                            <button onclick="voteFrase(1)" class="vote-btn">❤️ Me gusta</button>
+                            <span class="vote-count">0 votos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="frase-card" data-votes="0">
+                        <h3>"¡Qué gonorrea tan buena!"</h3>
+                        <p>Expresión para referirse a algo excelente o extraordinario en nuestra jerga paisa.</p>
+                        <div class="voting-section">
+                            <button onclick="voteFrase(2)" class="vote-btn">❤️ Me gusta</button>
+                            <span class="vote-count">0 votos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="frase-card" data-votes="0">
+                        <h3>"Vamos a hacer una vaca"</h3>
+                        <p>Cuando nos juntamos para colaborar y comprar algo entre todos, así somos los paisas.</p>
+                        <div class="voting-section">
+                            <button onclick="voteFrase(3)" class="vote-btn">❤️ Me gusta</button>
+                            <span class="vote-count">0 votos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="frase-card" data-votes="0">
+                        <h3>"¡Ombe, qué chimba!"</h3>
+                        <p>Cuando algo nos parece increíble o extraordinario, esta es nuestra expresión favorita.</p>
+                        <div class="voting-section">
+                            <button onclick="voteFrase(4)" class="vote-btn">❤️ Me gusta</button>
+                            <span class="vote-count">0 votos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="frase-card" data-votes="0">
+                        <h3>"¡Parcero, venga acá!"</h3>
+                        <p>La forma más cariñosa de llamar a un amigo en tierras paisas.</p>
+                        <div class="voting-section">
+                            <button onclick="voteFrase(5)" class="vote-btn">❤️ Me gusta</button>
+                            <span class="vote-count">0 votos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button onclick="previousFrase()">❮</button>
+                    <span id="carousel-counter">1 / 6</span>
+                    <button onclick="nextFrase()">❯</button>
+                </div>
+                <div class="auto-play-control">
+                    <button onclick="toggleAutoPlay()" id="autoPlayBtn">⏸️ Pausar</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="celebracion">
+            <div class="container">
+                <h2>🎊 Cómo Celebramos en La Pintada</h2>
+                <div class="celebration-timeline">
+                    <div class="timeline-item">
+                        <div class="time">9:00 AM</div>
+                        <div class="activity">
+                            <h4>Izando la Bandera</h4>
+                            <p>Ceremonia cívica en el parque principal con el himno antioqueño</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="time">10:30 AM</div>
+                        <div class="activity">
+                            <h4>Desfile Cultural</h4>
+                            <p>Instituciones educativas muestran danzas y tradiciones paisas</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="time">2:00 PM</div>
+                        <div class="activity">
+                            <h4>Festival Gastronómico</h4>
+                            <p>Degustación de platos típicos preparados por las familias pintadeñas</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="time">7:00 PM</div>
+                        <div class="activity">
+                            <h4>Noche Cultural</h4>
+                            <p>Presentaciones de música carrilera y folclórica en la plaza</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="container">
+                <h2>🖼️ Nuestra Pintada Querida</h2>
+                <div class="image-grid">
+                    <div class="image-card" onclick="openModal('imagenes/vista-panoramica.PNG', 'Vista panorámica de La Pintada', 'Las hermosas montañas que rodean nuestro municipio')">
+                        <img src="imagenes/vista-panoramica.PNG" alt="Vista de La Pintada" loading="lazy" onerror="this.src='https://via.placeholder.com/400x250/2d5a3d/ffffff?text=Vista+Panorámica'">
+                        <div class="image-overlay">
+                            <h3>🏔️ Vista Panorámica</h3>
+                            <p>Las hermosas montañas que rodean nuestro municipio</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-card" onclick="openModal('imagenes/rio-cauca.PNG', 'Río Cauca a su paso por La Pintada', 'El majestuoso río que baña nuestras tierras')">
+                        <img src="imagenes/rio-cauca.PNG" alt="Río Cauca" loading="lazy" onerror="this.src='https://via.placeholder.com/400x250/4682b4/ffffff?text=Río+Cauca'">
+                        <div class="image-overlay">
+                            <h3>🌊 Río Cauca</h3>
+                            <p>El majestuoso río que baña nuestras tierras</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-card" onclick="openModal('imagenes/iglesia-san-bartolome.PNG', 'Iglesia San Bartolomé de La Pintada', 'Nuestro templo principal, centro de fe y tradición')">
+                        <img src="imagenes/iglesia-san-bartolome.PNG" alt="Iglesia San Bartolomé" loading="lazy" onerror="this.src='https://via.placeholder.com/400x250/8b4513/ffffff?text=Iglesia+San+Bartolomé'">
+                        <div class="image-overlay">
+                            <h3>⛪ Iglesia San Bartolomé</h3>
+                            <p>Nuestro templo principal, centro de fe y tradición</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-card" onclick="openModal('imagenes/estacion-ferrocarril.PNG', 'Estación del Ferrocarril de Antioquia', 'Patrimonio histórico de nuestra región')">
+                        <img src="imagenes/estacion-ferrocarril.PNG" alt="Estación del Ferrocarril" loading="lazy" onerror="this.src='https://via.placeholder.com/400x250/708090/ffffff?text=Estación+del+Tren'">
+                        <div class="image-overlay">
+                            <h3>🚂 Estación del Ferrocarril</h3>
+                            <p>Patrimonio histórico de nuestra región</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-card" onclick="openModal('imagenes/parque-principal.PNG', 'Parque Principal de La Pintada', 'Corazón social y cultural de La Pintada')">
+                        <img src="imagenes/parque-principal.PNG" alt="Parque Principal" loading="lazy" onerror="this.src='https://via.placeholder.com/400x250/228b22/ffffff?text=Parque+Principal'">
+                        <div class="image-overlay">
+                            <h3>🌳 Parque Principal</h3>
+                            <p>Corazón social y cultural de La Pintada</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-card" onclick="openModal('imagenes/cultivos-cafe.PNG', 'Cultivos de café en La Pintada', 'El oro verde que nos identifica')">
+                        <img src="imagenes/cultivos-cafe.PNG" alt="Cultivos de Café" loading="lazy" onerror="this.src='https://via.placeholder.com/400x250/4a7c3a/ffffff?text=Cultivos+de+Café'">
+                        <div class="image-overlay">
+                            <h3>☕ Cultivos de Café</h3>
+                            <p>El oro verde que nos identifica</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="antioqueñidad-gallery">
+            <div class="container">
+                <h2>📸 Celebrando la Antioqueñidad</h2>
+                <div class="antioqueñidad-grid">
+                    <div class="celebration-card" onclick="openModal('imagenes/celebracion-antioqueñidad.PNG', 'Celebración del Día de la Antioqueñidad', 'Familias paisas reunidas celebrando nuestra identidad cultural')">
+                        <img src="imagenes/celebracion-antioqueñidad.PNG" alt="Celebración Antioqueñidad" loading="lazy" onerror="this.src='https://via.placeholder.com/400x220/ffd700/2d5a3d?text=Celebración+Antioqueñidad'">
+                        <div class="celebration-overlay">
+                            <h3>🎉 Celebración Principal</h3>
+                            <p>Familias paisas reunidas celebrando nuestra identidad</p>
+                        </div>
+                    </div>
+                    
+                    <div class="celebration-card" onclick="openModal('imagenes/cabalgata.PNG', 'Cabalgata del Día de la Antioqueñidad', 'Jinetes orgullosos desfilando por las calles de La Pintada')">
+                        <img src="imagenes/cabalgata.PNG" alt="Cabalgata" loading="lazy" onerror="this.src='https://via.placeholder.com/400x220/d2691e/ffffff?text=Cabalgata+Tradicional'">
+                        <div class="celebration-overlay">
+                            <h3>🏇 Cabalgata Tradicional</h3>
+                            <p>Jinetes orgullosos desfilando por nuestras calles</p>
+                        </div>
+                    </div>
+                    
+                    <div class="celebration-card" onclick="openModal('imagenes/bandeja-paisa.PNG', 'La tradicional bandeja paisa', 'El plato más representativo de nuestra gastronomía antioqueña')">
+                        <img src="imagenes/bandeja-paisa.PNG" alt="Bandeja Paisa" loading="lazy" onerror="this.src='https://via.placeholder.com/400x220/b22222/ffffff?text=Bandeja+Paisa'">
+                        <div class="celebration-overlay">
+                            <h3>🍲 Gastronomía Paisa</h3>
+                            <p>El plato más representativo de nuestra cultura</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal para ver imágenes en grande -->
+        <div id="imageModal" class="modal" onclick="closeModal()">
+            <div class="modal-content" onclick="event.stopPropagation()">
+                <span class="close-button" onclick="closeModal()">&times;</span>
+                <img id="modalImage" src="" alt="">
+                <div class="modal-caption">
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDescription"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección interactiva de juegos -->
+        <section class="interactive-games">
+            <div class="container">
+                <h2>🎮 Juegos Paisas Interactivos</h2>
+                <div class="games-grid">
+                    <div class="game-card">
+                        <h3>🎯 Adivina la Frase Paisa</h3>
+                        <div id="phrase-game">
+                            <p id="phrase-question">¿Qué significa "¡Ey, ave María pues!"?</p>
+                            <div class="game-options">
+                                <button onclick="checkAnswer(0, 'phrase')">Es un saludo</button>
+                                <button onclick="checkAnswer(1, 'phrase')">Expresión de sorpresa</button>
+                                <button onclick="checkAnswer(2, 'phrase')">Despedida</button>
+                            </div>
+                            <p id="phrase-result"></p>
+                        </div>
+                    </div>
+                    
+                    <div class="game-card">
+                        <h3>☕ Quiz del Café</h3>
+                        <div id="coffee-game">
+                            <p id="coffee-question">¿En qué región de Colombia se cultiva el mejor café?</p>
+                            <div class="game-options">
+                                <button onclick="checkAnswer(0, 'coffee')">Costa Caribe</button>
+                                <button onclick="checkAnswer(1, 'coffee')">Eje Cafetero y Antioquia</button>
+                                <button onclick="checkAnswer(2, 'coffee')">Amazonía</button>
+                            </div>
+                            <p id="coffee-result"></p>
+                        </div>
+                    </div>
+                    
+                    <div class="game-card">
+                        <h3>🎵 Reconoce la Canción</h3>
+                        <div id="music-game">
+                            <p>¡Haz clic para escuchar un ritmo paisa!</p>
+                            <button onclick="playPaisaMusic()" class="play-button">🎶 Reproducir</button>
+                            <div id="music-controls" style="display: none;">
+                                <p>¿Qué género musical es este?</p>
+                                <div class="game-options">
+                                    <button onclick="checkAnswer(0, 'music')">Salsa</button>
+                                    <button onclick="checkAnswer(1, 'music')">Carrilera</button>
+                                    <button onclick="checkAnswer(2, 'music')">Vallenato</button>
+                                </div>
+                            </div>
+                            <p id="music-result"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>💚 Con amor para La Pintada, Antioquia 💚</p>
+            <p><em>"Donde quiera que vayas, lleva a Antioquia en el corazón"</em></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
